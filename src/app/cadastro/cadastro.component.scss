@@ -17,9 +17,19 @@
   margin-top: 20px;
 }
 
-.form-row {
+.form-column {
   display: flex;
   gap: 16px;
+  flex-direction: column;
+  max-width: 800px;
+  width: 100%;
+}
+.form-column2{
+  display: flex;
+  gap: 16px;
+  flex-direction: column;
+  max-width: 400px;
+  width: 100%;
 }
 
 mat-form-field {
