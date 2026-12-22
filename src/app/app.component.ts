@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { RouterOutlet, RouterLink } from '@angular/router';
 import{MatButtonModule} from '@angular/material/button';
 import {MatToolbarModule} from '@angular/material/toolbar'
+import {MatIcon} from  '@angular/material/icon'
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,MatButtonModule,MatToolbarModule],
+  imports: [RouterOutlet,RouterLink,MatIcon,MatButtonModule,MatToolbarModule],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })
