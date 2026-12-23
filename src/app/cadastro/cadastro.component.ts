@@ -23,6 +23,10 @@ export class CadastroComponent {
 
 cliente: Cliente = Cliente.newCliente();
 
+Salvar(){
 
+console.log('Dados Cliente:', this.cliente);
+
+}
 
 }

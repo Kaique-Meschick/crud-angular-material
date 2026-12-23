@@ -1,7 +1,7 @@
 <div class="container">
     <div class="form-container">
 
-        <form class="mt-60" #clienteFrm="ngForm">
+        <form class="mt-60" #clienteFrm="ngForm" (ngSubmit)="Salvar()">
             <mat-card>
                 <mat-card-header>
                     <mat-card-title>
@@ -43,7 +43,7 @@
 
                 </mat-card-content>
                 <mat-card-actions>
-                    <button mat-flat-button color="primary">
+                    <button mat-flat-button color="primary" type="submit">
                         <mat-icon fontIcon="save"></mat-icon>
                         Salvar
                     </button>
