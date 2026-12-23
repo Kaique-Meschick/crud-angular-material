@@ -1,11 +1,14 @@
 .example-spacer{
     flex: 1 1 auto;
 }
-.mat-toolbar{
-    background:#343dff;
-    color:black;
-
+.toolbar{
+    background-color: #343dff;
+    color:white;
 }
-.form-bar{
-    color: white;
+.toolbar-title{
+    color:white;
+    font-weight: bold;
+}
+.toolbar a[mat-button] {
+  color: white !important;
 }
