@@ -16,8 +16,14 @@ export class ClienteService {
 
  }
 
- pesquisarCliente(nome: string) : Cliente[] {
-  return this.obterStorage();
+ pesquisarCliente(nomeBusca: string) : Cliente[] {
+ const clientes = this.obterStorage();
+
+ if(!nomeBusca){
+  return clientes;
+ }
+ return clientes.filter(cliente =>cliente.nome?.indexOf(nomeBusca) !== -1)
+
  }
 
 
